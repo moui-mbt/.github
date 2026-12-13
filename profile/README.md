@@ -1,6 +1,9 @@
 <div align="center">
 
-# MoUI
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moui-mbt/.github/main/profile/assets/moui-logo-reversed.svg">
+  <img src="https://raw.githubusercontent.com/moui-mbt/.github/main/profile/assets/moui-logo.svg" alt="MoUI" width="340">
+</picture>
 
 **MoonBit 的声明式 GUI 开发与生态组织**
 
